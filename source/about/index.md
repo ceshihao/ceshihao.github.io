@@ -28,31 +28,16 @@ github ID: [**ceshihao**](https://github.com/ceshihao)
 
 ### 维护
 
-[**ssm-public-documents**](https://github.com/ceshihao/ssm-public-documents) AWS SystemManager Public Documents
-
-* Github Actions 自动更新
+* [**ssm-public-documents**](https://github.com/ceshihao/ssm-public-documents) AWS SystemManager Public Documents，Github Actions 自动更新
+* [**windowsupdate**](https://github.com/ceshihao/windowsupdate) Go 的 Windows Update (WUA) 库，收录于 [awesome-go](https://github.com/avelino/awesome-go)
 
 ### 贡献
 
-[**Kubernetes**](https://github.com/kubernetes/kubernetes/commits?author=ceshihao) Container Management
-
-* scheduling相关的一些issues。
-
-[**RedisShake**](https://github.com/alibaba/RedisShake/commits?author=ceshihao) A tool for synchronizing data between two redis
-
-* 增加对源端或目的端为redis sentinel时，增加redis连接tls加密时的支持。
-* 增加Prometheus metric的支持。
-* 增加restore和rump下key白名单的支持。
-
-[**SQLboiler**](https://github.com/volatiletech/sqlboiler/commits?author=ceshihao) A Golang ORM
-
-* 维护公司内部的fork，满足公司业务需求的功能，修开源版本中存在的bug。
-* 将通用的patch合并回上游github。
-
-[**TiDB**](https://github.com/pingcap/tidb/commits?author=ceshihao) A Distributed SQL Database
-
-* 增加了对SQL index hint的检查。
-
-[**gh-ost**](https://github.com/github/gh-ost/commits?author=ceshihao) An Online Migration Tool for MySQL
-
-* 提供了对中文(gbk encoding)的支持。
+* [**Kubernetes**](https://github.com/kubernetes/kubernetes/commits?author=ceshihao) 多个 PR 合入：NoSchedule taint 行为一致性、Pod status 修复、scheduler 测试工具迁移等
+* [**Dapr**](https://github.com/dapr/components-contrib/commits?author=ceshihao) 新增 AlibabaCloud OOS Parameter Store secret 组件（含文档）
+* [**RedisShake**](https://github.com/tair-opensource/RedisShake/commits?author=ceshihao) 6 个 PR 合入：sentinel/TLS 支持、Prometheus metrics、key 白名单及稳定性修复
+* [**AgentScope**](https://github.com/agentscope-ai/agentscope/commits?author=ceshihao) redis_memory、meta tool 逻辑分离、FunctionCallOutput 等修复（含 agentscope-runtime）
+* [**alibaba-cloud-ops-mcp-server**](https://github.com/aliyun/alibaba-cloud-ops-mcp-server/commits?author=ceshihao) UT/CI 覆盖率体系与 tools 重构，收录于 awesome-mcp-servers
+* [**SQLboiler**](https://github.com/aarondl/sqlboiler/commits?author=ceshihao) 维护内部 fork 并回馈上游：MySQL TIME 类型、signed bigint 等修复
+* [**TiDB**](https://github.com/pingcap/tidb/commits?author=ceshihao) SQL index hint 检查
+* [**gh-ost**](https://github.com/github/gh-ost/commits?author=ceshihao) 中文（gbk encoding）支持
