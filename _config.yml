@@ -73,11 +73,3 @@ pagination_dir: page
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: next
-
-# Deployment
-## Docs: https://hexo.io/docs/deployment.html
-deploy:
-  type: git
-  repo: git@github.com:ceshihao/ceshihao.github.io.git
-  branch: master
-  message: Ceshihao updated his blog @ {{ now('YYYY-MM-DD HH:mm:ss') }}.
