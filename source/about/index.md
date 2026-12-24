@@ -7,7 +7,7 @@ date: 2018-01-10 23:11:38
 
 | 时间 | 公司 | 职位 |
 |----|----|----|
-| 2019.08 -- 至今 | [**阿里云**](https://www.aliyun.com/) | 技术专家 |
+| 2019.08 -- 至今 | [**阿里云**](https://www.aliyun.com/) | 高级技术专家 |
 | 2015.01 -- 2019.08 | [**Freewheel**](https://www.freewheel.com/) | 高级软件工程师 |
 | 2012.04 -- 2014.12 | [**MicroStrategy**](https://www.microstrategy.com/) | 高级软件测试开发工程师 |
 
