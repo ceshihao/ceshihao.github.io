@@ -1,7 +1,8 @@
 ---
 title: Docker容器中JVM资源限制
 date: 2021-11-23 15:33:42
-tags:
+tags: [java, jvm, docker]
+description: 旧版 JVM 不识别 Docker 的 CGroup 资源限制，会把宿主机内存当作上限而导致容器 OOM。本文对比 8u131 与 8u191 两个阶段的行为差异，给出 UseContainerSupport 的正确配置与结论。
 ---
 
 ## 问题背景

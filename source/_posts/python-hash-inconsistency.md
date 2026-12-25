@@ -2,6 +2,7 @@
 title: Python的hash函数每次执行结果不一样的问题
 date: 2020-11-18 14:41:50
 tags: [python, hash]
+description: 排查 Python 字符串 hash 在不同进程间结果不一致的问题：定位到 PYTHONHASHSEED 随机化，给出验证实验与固定 hash 的解决方法。
 ---
 
 ## 问题描述

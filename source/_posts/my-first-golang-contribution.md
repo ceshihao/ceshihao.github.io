@@ -2,6 +2,7 @@
 title: 记一次 Golang Contribution
 date: 2018-04-19 18:15:13
 tags: [golang, gerrit, open-source]
+description: 记录向 Go 标准库 text/template 提交第一个 contribution 的完整流程：Gerrit 注册、CLA、go-contrib-init 与 code review，兼谈与 GitHub 流程的差异。
 ---
 
 源于这个 issue [#24767](https://github.com/golang/go/issues/24767)。正好我最近也在用 `text/template` 这个包来做一些工具（其实主要因为我太弱，这个改动简单……），所以产生了兴趣。

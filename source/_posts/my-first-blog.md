@@ -2,6 +2,7 @@
 title: My First Blog
 date: 2017-09-06 15:01:19
 tags: blog
+description: The inaugural post of this blog: a quick hello and a note on building the site with Hexo.
 ---
 
 Hello everyone!

@@ -2,6 +2,7 @@
 title: Trace MySQL DB Operations in Opentracing System
 date: 2018-11-28 22:17:00
 tags: [golang, database, mysql-driver, opentracing]
+description: Instrument MySQL queries in Go with instrumentedsql and OpenTracing so DB spans show up in Zipkin/Jaeger, with code examples and a performance benchmark.
 ---
 
 ## Prerequisite
