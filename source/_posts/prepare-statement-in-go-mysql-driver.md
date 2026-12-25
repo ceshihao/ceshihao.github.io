@@ -2,6 +2,7 @@
 title: Prepare Statements in Golang MySQL Driver
 date: 2018-01-10 16:27:09
 tags: [golang, database, mysql-driver, prepare-statement]
+description: How go-sql-driver/mysql implements prepared statements in plaintext and interpolation modes, and what the difference means for SQL injection safety and performance.
 ---
 
 [`go-sql-driver/mysql`](https://github.com/go-sql-driver/mysql) has two kinds of functions `Query()` and `Exec()`.
