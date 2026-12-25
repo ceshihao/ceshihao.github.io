@@ -8,11 +8,12 @@ hexo.extend.generator.register('llms_txt', locals => {
   const lines = [
     "# Ceshihao's Blog",
     '',
-    '> Personal blog of Zheng Dayu (GitHub: ceshihao), Senior Staff Engineer at Alibaba Cloud. Topics: Kubernetes, cloud native, Go, Java/JVM, Python, MySQL, distributed tracing and LLM infrastructure.',
+    '> Personal blog of Zheng Dayu (GitHub: ceshihao), Staff Engineer at Alibaba Cloud. Topics: Kubernetes, cloud native, Go, Java/JVM, Python, MySQL, distributed tracing and LLM infrastructure.',
     '',
     '## Pages',
     '',
-    `- [About / Resume](${base}/about/): work history, education and open-source contributions`,
+    `- [About / Resume (Chinese)](${base}/about/): work history, education and open-source contributions`,
+    `- [About / Resume (English)](${base}/en/about/): work history, education and open-source contributions`,
     '',
     '## Posts',
     ''

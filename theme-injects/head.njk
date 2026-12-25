@@ -27,19 +27,22 @@
   "author": {
     "@type": "Person",
     "name": {{ config.author | dump }},
-    "jobTitle": "Senior Staff Engineer",
+    "jobTitle": "Staff Engineer",
     "worksFor": { "@type": "Organization", "name": "Alibaba Cloud" },
     "url": {{ (config.url + '/about/') | dump }}
   }
 }
 </script>
-{% elif page.path === 'about/index.html' %}
+{% elif page.path === 'about/index.html' or page.path === 'en/about/index.html' %}
+<link rel="alternate" hreflang="zh-CN" href="{{ config.url }}/about/">
+<link rel="alternate" hreflang="en" href="{{ config.url }}/en/about/">
+<link rel="alternate" hreflang="x-default" href="{{ config.url }}/about/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": {{ config.author | dump }},
-  "jobTitle": "Senior Staff Engineer",
+  "jobTitle": "Staff Engineer",
   "worksFor": { "@type": "Organization", "name": "Alibaba Cloud" },
   "url": {{ (config.url + '/about/') | dump }},
   "sameAs": ["https://github.com/ceshihao"]
