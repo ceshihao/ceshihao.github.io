@@ -1,0 +1,48 @@
+{% if page.layout === 'post' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | dump }},
+  "description": {{ page.description | dump }},
+  "datePublished": {{ page.date.toISOString() | dump }},
+  "dateModified": {{ page.updated.toISOString() | dump }},
+  "inLanguage": {{ config.language | dump }},
+  "author": {
+    "@type": "Person",
+    "name": {{ config.author | dump }},
+    "url": {{ (config.url + '/about/') | dump }}
+  },
+  "mainEntityOfPage": {{ (config.url + '/' + page.path.replace('index.html', '')) | dump }}
+}
+</script>
+{% elif is_home() %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ config.title | dump }},
+  "url": {{ (config.url + '/') | dump }},
+  "description": {{ config.description | dump }},
+  "author": {
+    "@type": "Person",
+    "name": {{ config.author | dump }},
+    "jobTitle": "Senior Staff Engineer",
+    "worksFor": { "@type": "Organization", "name": "Alibaba Cloud" },
+    "url": {{ (config.url + '/about/') | dump }}
+  }
+}
+</script>
+{% elif page.path === 'about/index.html' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ config.author | dump }},
+  "jobTitle": "Senior Staff Engineer",
+  "worksFor": { "@type": "Organization", "name": "Alibaba Cloud" },
+  "url": {{ (config.url + '/about/') | dump }},
+  "sameAs": ["https://github.com/ceshihao"]
+}
+</script>
+{% endif %}
